@@ -1,0 +1,152 @@
+# ===================================
+# Virtual Environments
+# ===================================
+# Python virtual environments (common names)
+venv/
+env/
+ENV/
+.venv/
+.env/
+myenv/
+my_env/
+python-env/
+py-env/
+virtualenv/
+
+# Conda environments
+conda-env/
+miniconda/
+anaconda/
+
+# Pipenv
+Pipfile.lock
+
+# Poetry
+poetry.lock
+
+# ===================================
+# Environment Variables
+# ===================================
+.env
+.env.local
+.env.development
+.env.production
+.env.staging
+.env.test
+*.env
+
+# ===================================
+# Python
+# ===================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+.hypothesis/
+.pytest_cache/
+
+# ===================================
+# Node.js (if you have JS/TS projects)
+# ===================================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+yarn.lock
+
+# ===================================
+# IDEs and Editors
+# ===================================
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# ===================================
+# Logs and Databases
+# ===================================
+*.log
+*.sqlite
+*.sqlite3
+*.db
+
+# ===================================
+# OS Generated Files
+# ===================================
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# ===================================
+# Temporary Files
+# ===================================
+*.tmp
+*.temp
+.cache/
+.temp/
+
+# ===================================
+# Jupyter Notebooks
+# ===================================
+.ipynb_checkpoints/
+
+# ===================================
+# Docker (if applicable)
+# ===================================
+Dockerfile.prod
+docker-compose.override.yml
+
+# ===================================
+# Config Files (be careful - some might be needed)
+# ===================================
+config.ini
+secrets.json
+credentials.json
+
+# ===================================
+# Application Specific
+# ===================================
+# Add your specific files/folders here
+uploads/
+media/
+static/collected/
